@@ -1,16 +1,38 @@
-## Hi there 👋
+# 你好，我是周游
 
-<!--
-**zhouyouai/zhouyouai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**20 年商业实战 · 把 AI 变成中小企业的现金流、利润与资产。**
 
-Here are some ideas to get you started:
+我不讲空泛的 AI 科普，也不堆花哨的工具测评。  
+这里只放我自己真正在用、验证过能替生意**省时间、提转化、算清账**的商业与 AI Skill（技能包）。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 我正在做的事
+
+- **看清牌局**：用损益账和底层常识，帮你拆穿伪需求、伪增长和伪 AI 投入。
+- **用对杠杆**：把原本靠人堆、靠熬夜、靠老师傅手感的活，拆成普通团队也能跑的 AI 工作流。
+- **换个剧本活**：先做轻、先做高净利、先保掌控权，再谈放大。
+
+---
+
+### 即将陆续开源的 Skill 方向
+
+> 目前正在对内部自用 Skill 做脱敏和整理，去掉私密数据后分批公开：
+
+- 商业诊断与决策辅助类 Skill
+- 内容选题、改稿与去 AI 味质检类 Skill
+- 高客单私域转化与运营提效类 Skill
+
+*如果你不想错过第一批开源更新，可以点右上角 **Follow**，或在下方找到我。*
+
+---
+
+### 在哪里找到我
+
+- **公众号**：搜索 **「周游聊生意」**（微信号：`zhouyouai88999`）
+- **视频号**：搜索 **「周游聊赚钱」**
+- **合作与交流**：关注公众号后，可在底部菜单查看详情
+
+---
+
+<sub>商业的尽头是现金流，AI 的价值是替人扛活。欢迎常来逛。</sub>
